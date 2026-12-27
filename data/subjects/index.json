@@ -1,0 +1,24 @@
+
+{
+  "project": "Carbon Footprint",
+  "version": "1.0",
+  "exams": [
+    {
+      "id": "neet-pg",
+      "name": "NEET PG"
+    },
+    {
+      "id": "ini-cet",
+      "name": "INI-CET"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "microbiology",
+      "name": "Microbiology",
+      "category": "Preclinical",
+      "dataPath": "./microbiology/",
+      "available": true
+    }
+  ]
+}
