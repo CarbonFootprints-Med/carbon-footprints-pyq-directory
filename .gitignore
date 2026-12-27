@@ -1,0 +1,9 @@
+# Python virtual environment
+.venv/
+
+# Original Excel source files
+source_files/
+
+# Python cache
+__pycache__/
+*.pyc
