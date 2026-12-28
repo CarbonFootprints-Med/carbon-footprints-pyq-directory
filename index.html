@@ -1,33 +1,76 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="src/styles/main.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Carbon Footprint: A medical entrance examination PYQ directory for NEET PG and INI-CET.">
-
+    <meta name="description" content="Carbon Footprint: a medical entrance examination PYQ directory for NEET PG and INI-CET.">
     <meta name="theme-color" content="#17382E">
-
+    <link rel="stylesheet" href="src/styles/main.css">
+    <script type="module" src="./src/scripts/main.js"></script>
     <title>Carbon Footprint | Medical PYQ Directory</title>
 </head>
-
 <body>
-
     <header>
-        <h1>CARBON FOOTPRINT</h1>
-        <p>Medical PYQ Intelligence Platform</p>
+        <div class="site-header">
+            <a class="brand" href="./" aria-label="Carbon Footprint home">Carbon Footprint</a>
+            <span class="header-note">Medical PYQ directory</span>
+        </div>
     </header>
 
-    <main>
-        <h2>Welcome to Carbon Footprint</h2>
-        <p>Your medical entrance examination preparation companion.</p>
+    <main class="page-shell">
+        <section class="intro" aria-labelledby="page-title">
+            <p class="eyebrow">Subject library / Microbiology</p>
+            <h1 id="page-title">A clear view of your exam archive.</h1>
+            <p class="intro-copy">Microbiology previous-year concepts, organized across NEET PG and INI-CET.</p>
+        </section>
+
+        <section class="availability" aria-labelledby="availability-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Public dataset status</p>
+                    <h2 id="availability-title">Microbiology availability</h2>
+                </div>
+                <span id="subject-status" class="status-badge" data-state="loading" role="status" aria-live="polite">Checking registry</span>
+            </div>
+
+            <p id="registry-message" class="section-copy">Loading the subject registry…</p>
+
+            <div class="exam-grid" aria-label="Exam datasets">
+                <article class="exam-card" id="exam-card-neet-pg" aria-labelledby="neet-title">
+                    <div class="card-topline">
+                        <span class="exam-index">01</span>
+                        <span class="status-badge" data-dataset-status="neet-pg" data-state="loading" role="status" aria-live="polite">Loading</span>
+                    </div>
+                    <h3 id="neet-title">NEET PG</h3>
+                    <p class="record-count" data-record-count="neet-pg">—</p>
+                    <p class="card-caption">Microbiology records</p>
+                    <p class="card-message" data-dataset-message="neet-pg">Waiting for public data</p>
+                </article>
+
+                <article class="exam-card" id="exam-card-ini-cet" aria-labelledby="ini-title">
+                    <div class="card-topline">
+                        <span class="exam-index">02</span>
+                        <span class="status-badge" data-dataset-status="ini-cet" data-state="loading" role="status" aria-live="polite">Loading</span>
+                    </div>
+                    <h3 id="ini-title">INI-CET</h3>
+                    <p class="record-count" data-record-count="ini-cet">—</p>
+                    <p class="card-caption">Microbiology records</p>
+                    <p class="card-message" data-dataset-message="ini-cet">Waiting for public data</p>
+                </article>
+            </div>
+
+            <aside class="history-note" id="aiims-note" data-state="loading" aria-live="polite">
+                <span class="history-mark" aria-hidden="true">A</span>
+                <div>
+                    <h3>Historical AIIMS years</h3>
+                    <p id="aiims-message">Checking INI-CET history…</p>
+                </div>
+            </aside>
+        </section>
     </main>
 
     <footer>
-        <p>Carbon Footprint · Built for medical learners.</p>
+        <p>Carbon Footprint <span aria-hidden="true">·</span> Built for medical learners</p>
     </footer>
-<script src="./src/scripts/main.js"></script>
 </body>
 </html>

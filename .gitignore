@@ -4,6 +4,18 @@
 # Original Excel source files
 source_files/
 
+# Canonical datasets stay local; only generated public data is publishable.
+local_data/
+
+# Complete static deployment site; generated from tracked public sources.
+dist/
+.dist-backup-*/
+site_build/
+.site_build-backup-*/
+
+# Local preview snapshot contains internal record fields.
+microbiology-preview.json
+
 # Python cache
 __pycache__/
 *.pyc
